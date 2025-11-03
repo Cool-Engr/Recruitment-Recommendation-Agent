@@ -66,10 +66,6 @@ python -u -m jobber
 
 6. enter your task. sample task -
 
-```bash
-apply for a backend engineer role based in helsinki on linkedin
-```
-
 ### Run evals
 
 1. For Jobber
@@ -87,24 +83,3 @@ apply for a backend engineer role based in helsinki on linkedin
 #### citations
 
 a bunch of amazing work in the space has inspired this. see [webvoyager](https://arxiv.org/abs/2401.13919), [agent-e](https://arxiv.org/abs/2407.13032)
-
-```
-@article{he2024webvoyager,
-  title={WebVoyager: Building an End-to-End Web Agent with Large Multimodal Models},
-  author={He, Hongliang and Yao, Wenlin and Ma, Kaixin and Yu, Wenhao and Dai, Yong and Zhang, Hongming and Lan, Zhenzhong and Yu, Dong},
-  journal={arXiv preprint arXiv:2401.13919},
-  year={2024}
-}
-```
-
-```
-@misc{abuelsaad2024-agente,
-      title={Agent-E: From Autonomous Web Navigation to Foundational Design Principles in Agentic Systems},
-      author={Tamer Abuelsaad and Deepak Akkil and Prasenjit Dey and Ashish Jagmohan and Aditya Vempaty and Ravi Kokku},
-      year={2024},
-      eprint={2407.13032},
-      archivePrefix={arXiv},
-      primaryClass={cs.AI},
-      url={https://arxiv.org/abs/2407.13032},
-}
-```
